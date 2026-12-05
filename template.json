@@ -1,5 +1,5 @@
 {
-  "name": "Temporal v1 Durable Workflows Server",
+  "name": "Temporal Durable Workflows Server",
   "description": "Reliable, retryable workflows in any language. Temporal server plus Web UI.",
   "category": "Queues",
   "tags": [
@@ -303,5 +303,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Temporal v1 Durable Workflows Server"
 }

@@ -1,8 +1,8 @@
-# Temporal v1 Durable Workflows Server — composer spec
+# Temporal Durable Workflows Server — composer spec
 
 | Field | Value |
 |---|---|
-| Listing name | **Temporal v1 Durable Workflows Server** (version label `v1` = Temporal Server major; tags are `v1.32.1`) |
+| Listing name | **Temporal Durable Workflows Server** (version label `v1` = Temporal Server major; tags are `v1.32.1`) |
 | Description | Reliable, retryable workflows in any language. Temporal server plus Web UI. (79 chars, unchanged) |
 | Category | Queues |
 | Tags | temporal, workflows, durable-execution, orchestration, microservices, grpc |
